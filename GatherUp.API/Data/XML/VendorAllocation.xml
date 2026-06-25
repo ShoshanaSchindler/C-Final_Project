@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityListOfVendorAllocation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Items>
+    <VendorAllocation Id="1">
+      <Name>Jerusalem Hall Rental</Name>
+      <AmountOwed>5000</AmountOwed>
+      <HasReceipt>false</HasReceipt>
+      <Receipts />
+    </VendorAllocation>
+    <VendorAllocation Id="2">
+      <Name>Tel Aviv Catering</Name>
+      <AmountOwed>1800</AmountOwed>
+      <HasReceipt>false</HasReceipt>
+      <Receipts />
+    </VendorAllocation>
+  </Items>
+</EntityListOfVendorAllocation>

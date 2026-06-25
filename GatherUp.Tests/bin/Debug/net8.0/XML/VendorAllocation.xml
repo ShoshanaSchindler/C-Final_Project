@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityListOfVendorAllocation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Items>
+    <VendorAllocation Id="1">
+      <Name>Hall Rental</Name>
+      <AmountOwed>3300</AmountOwed>
+      <HasReceipt>true</HasReceipt>
+      <Receipts>
+        <ReceiptDetails>
+          <Id>1</Id>
+          <ReceiptNumber>RCP-001</ReceiptNumber>
+          <Amount>500</Amount>
+          <Date>2026-06-24T00:00:00+03:00</Date>
+          <FilePath>receipt1.pdf</FilePath>
+        </ReceiptDetails>
+        <ReceiptDetails>
+          <Id>2</Id>
+          <ReceiptNumber>RCP-002</ReceiptNumber>
+          <Amount>300</Amount>
+          <Date>2026-06-21T00:00:00+03:00</Date>
+          <FilePath>receipt2.pdf</FilePath>
+        </ReceiptDetails>
+      </Receipts>
+    </VendorAllocation>
+  </Items>
+</EntityListOfVendorAllocation>

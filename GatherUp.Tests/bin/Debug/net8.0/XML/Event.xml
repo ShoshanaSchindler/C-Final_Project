@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityListOfEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Items>
+    <Event Id="1">
+      <Name>GatherUp Opening Event</Name>
+      <Date>2026-07-24T00:00:00+03:00</Date>
+      <Location>בני ברק</Location>
+      <EventManagerId>1</EventManagerId>
+      <EventHostId>1</EventHostId>
+      <ParticipantIds>
+        <int>1</int>
+        <int>2</int>
+        <int>3</int>
+      </ParticipantIds>
+      <VendorAllocationIds>
+        <int>1</int>
+      </VendorAllocationIds>
+      <PollIds>
+        <int>1</int>
+        <int>2</int>
+        <int>3</int>
+      </PollIds>
+    </Event>
+  </Items>
+</EntityListOfEvent>

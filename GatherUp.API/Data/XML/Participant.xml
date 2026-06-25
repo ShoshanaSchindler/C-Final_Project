@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityListOfParticipant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Items>
+    <Participant Id="1">
+      <Name>Sara Cohen</Name>
+      <Email>sara@example.com</Email>
+      <Password>sara1234</Password>
+      <IsAttending>true</IsAttending>
+      <HasPaid>true</HasPaid>
+      <AmountContributed>321</AmountContributed>
+      <Preferences />
+      <NotificationSubscriptions />
+    </Participant>
+    <Participant Id="2">
+      <Name>Leah Levi</Name>
+      <Email>leah@example.com</Email>
+      <Password>leah1234</Password>
+      <IsAttending>false</IsAttending>
+      <HasPaid>true</HasPaid>
+      <AmountContributed>150</AmountContributed>
+      <Preferences />
+      <NotificationSubscriptions />
+    </Participant>
+    <Participant Id="3">
+      <Name>Miriam Manager</Name>
+      <Email>miriam@gatherup.com</Email>
+      <Password>pass1234</Password>
+      <IsAttending>true</IsAttending>
+      <HasPaid>false</HasPaid>
+      <AmountContributed>0</AmountContributed>
+      <Preferences />
+      <NotificationSubscriptions />
+    </Participant>
+    <Participant Id="10">
+      <Name>Dana Cohen</Name>
+      <Email>dana@example.com</Email>
+      <Password />
+      <IsAttending xsi:nil="true" />
+      <HasPaid>false</HasPaid>
+      <AmountContributed>0</AmountContributed>
+      <Preferences />
+      <NotificationSubscriptions />
+    </Participant>
+    <Participant Id="11">
+      <Name>Test User</Name>
+      <Email>test@test.com</Email>
+      <Password />
+      <IsAttending xsi:nil="true" />
+      <HasPaid>false</HasPaid>
+      <AmountContributed>0</AmountContributed>
+      <Preferences />
+      <NotificationSubscriptions />
+    </Participant>
+    <Participant Id="3">
+      <Name>nkfv</Name>
+      <Email>malka@gmail.com</Email>
+      <Password>malka1234</Password>
+      <IsAttending xsi:nil="true" />
+      <HasPaid>false</HasPaid>
+      <AmountContributed>0</AmountContributed>
+      <Preferences />
+      <NotificationSubscriptions />
+    </Participant>
+  </Items>
+</EntityListOfParticipant>

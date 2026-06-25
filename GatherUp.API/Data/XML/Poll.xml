@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityListOfPoll xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Items>
+    <Poll Id="1">
+      <Name>Opening Gala Preferences</Name>
+      <ClosingDate>2026-08-01T00:00:00</ClosingDate>
+      <Questions>
+        <PollQuestion Id="1">
+          <QuestionText>מה התאריך המועדף?</QuestionText>
+          <Options>
+            <string>01/08/2025</string>
+            <string>08/08/2025</string>
+            <string>15/08/2025</string>
+          </Options>
+          <Answers>
+            <Answer ParticipantId="1">
+              <SelectedOption>08/08/2025</SelectedOption>
+            </Answer>
+          </Answers>
+        </PollQuestion>
+        <PollQuestion Id="2">
+          <QuestionText>מה השעה המועדפת?</QuestionText>
+          <Options>
+            <string>17:00</string>
+            <string>18:00</string>
+            <string>19:00</string>
+          </Options>
+          <Answers>
+            <Answer ParticipantId="1">
+              <SelectedOption>17:00</SelectedOption>
+            </Answer>
+          </Answers>
+        </PollQuestion>
+      </Questions>
+    </Poll>
+    <Poll Id="2">
+      <Name>Summer Reunion Poll</Name>
+      <ClosingDate>2026-09-01T00:00:00</ClosingDate>
+      <Questions>
+        <PollQuestion Id="1">
+          <QuestionText>מה התאריך המועדף?</QuestionText>
+          <Options>
+            <string>05/09/2025</string>
+            <string>12/09/2025</string>
+            <string>20/09/2025</string>
+          </Options>
+          <Answers>
+            <Answer ParticipantId="1">
+              <SelectedOption>05/09/2025</SelectedOption>
+            </Answer>
+          </Answers>
+        </PollQuestion>
+        <PollQuestion Id="2">
+          <QuestionText>מה השעה המועדפת?</QuestionText>
+          <Options>
+            <string>17:00</string>
+            <string>18:00</string>
+            <string>19:00</string>
+          </Options>
+          <Answers>
+            <Answer ParticipantId="1">
+              <SelectedOption>17:00</SelectedOption>
+            </Answer>
+          </Answers>
+        </PollQuestion>
+      </Questions>
+    </Poll>
+  </Items>
+</EntityListOfPoll>

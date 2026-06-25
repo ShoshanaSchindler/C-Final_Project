@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityListOfPoll xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Items>
+    <Poll Id="1">
+      <Name>Initial Details Poll</Name>
+      <Description>Poll for choosing date and location</Description>
+      <ClosingDate xsi:nil="true" />
+      <Questions>
+        <PollQuestion Id="1">
+          <QuestionText>Which date do you prefer?</QuestionText>
+          <Options>
+            <string>Sunday</string>
+            <string>Monday</string>
+            <string>Tuesday</string>
+          </Options>
+          <Answers />
+        </PollQuestion>
+        <PollQuestion Id="2">
+          <QuestionText>Which location do you prefer?</QuestionText>
+          <Options>
+            <string>Jerusalem</string>
+            <string>Bnei Brak</string>
+            <string>Beit Shemesh</string>
+          </Options>
+          <Answers />
+        </PollQuestion>
+      </Questions>
+    </Poll>
+    <Poll Id="2">
+      <Name>Follow Up Poll</Name>
+      <Description>Poll for final event details</Description>
+      <ClosingDate xsi:nil="true" />
+      <Questions>
+        <PollQuestion Id="3">
+          <QuestionText>Do you need transportation?</QuestionText>
+          <Options>
+            <string>Yes</string>
+            <string>No</string>
+          </Options>
+          <Answers />
+        </PollQuestion>
+      </Questions>
+    </Poll>
+    <Poll Id="3">
+      <Name>סקר מיקום</Name>
+      <ClosingDate>2026-07-01T19:57:55.4636347+03:00</ClosingDate>
+      <Questions>
+        <PollQuestion Id="1">
+          <QuestionText>באיזו עיר מועדף לקיים?</QuestionText>
+          <Options>
+            <string>ירושלים</string>
+            <string>תל אביב</string>
+            <string>בני ברק</string>
+          </Options>
+          <Answers>
+            <Answer ParticipantId="2">
+              <SelectedOption>תל אביב</SelectedOption>
+            </Answer>
+            <Answer ParticipantId="3">
+              <SelectedOption>בני ברק</SelectedOption>
+            </Answer>
+          </Answers>
+        </PollQuestion>
+        <PollQuestion Id="2">
+          <QuestionText>איזה יום בשבוע?</QuestionText>
+          <Options>
+            <string>ראשון</string>
+            <string>שני</string>
+            <string>שלישי</string>
+          </Options>
+          <Answers />
+        </PollQuestion>
+      </Questions>
+    </Poll>
+  </Items>
+</EntityListOfPoll>

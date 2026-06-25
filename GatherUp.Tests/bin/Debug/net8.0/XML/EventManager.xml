@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityListOfEventManager xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Items>
+    <EventManager Id="1">
+      <Name>Miriam Manager</Name>
+      <Email>malkamaryles@gmail.com</Email>
+      <Password>123456789</Password>
+      <NotificationSubscriptions>
+        <ManagerNotificationType>AttendanceConfirmed</ManagerNotificationType>
+        <ManagerNotificationType>PaymentReceived</ManagerNotificationType>
+        <ManagerNotificationType>PollAnswerSubmitted</ManagerNotificationType>
+      </NotificationSubscriptions>
+    </EventManager>
+  </Items>
+</EntityListOfEventManager>

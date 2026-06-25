@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GatherUp</title>
+  <style>
+    :root {
+      --primary: #5b4fcf;
+      --primary-light: #ede9ff;
+      --danger: #e53e3e;
+      --success: #38a169;
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --text: #2d3748;
+      --muted: #8a94a6;
+      --border: #e8ecf4;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Tahoma, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+    header {
+      background: linear-gradient(135deg, #5b4fcf 0%, #7c6fe0 100%);
+      color: white;
+      padding: 0 40px;
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 4px 16px rgba(91,79,207,0.3);
+    }
+    header h1 { font-size: 1.4rem; font-weight: 700; letter-spacing: 0.3px; }
+    #userBadge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+      padding: 5px 16px;
+      font-size: 0.85rem;
+    }
+
+    nav {
+      background: white;
+      border-bottom: 1px solid var(--border);
+      padding: 0 40px;
+      display: flex;
+      gap: 2px;
+      box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+    }
+    nav button {
+      background: none; border: none;
+      padding: 16px 22px;
+      font-size: 0.9rem; color: var(--muted);
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      white-space: nowrap;
+      transition: all 0.2s;
+      font-weight: 500;
+    }
+    nav button:hover { color: var(--primary); background: var(--primary-light); border-radius: 8px 8px 0 0; }
+    nav button.active { color: var(--primary); border-bottom-color: var(--primary); font-weight: 600; }
+    nav button.logout { color: var(--danger); margin-right: auto; }
+
+    main { max-width: 860px; margin: 36px auto; padding: 0 20px; }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+      border: 1px solid var(--border);
+    }
+    .card-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .divider { border: none; border-top: 1px solid var(--border); margin: 22px 0; }
+
+    .row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; align-items: center; }
+    input, select {
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 14px;
+      font-size: 0.88rem;
+      color: var(--text);
+      background: white;
+      flex: 1;
+      min-width: 140px;
+      outline: none;
+      transition: border 0.2s, box-shadow 0.2s;
+      font-family: inherit;
+    }
+    input:focus, select:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(91,79,207,0.12);
+    }
+
+    .btn {
+      border: none; border-radius: 9px;
+      padding: 10px 22px; font-size: 0.88rem;
+      cursor: pointer; font-weight: 600;
+      transition: transform 0.1s, opacity 0.15s;
+      white-space: nowrap; font-family: inherit;
+    }
+    .btn:hover { opacity: 0.85; }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-success { background: var(--success); color: white; }
+    .btn-danger  { background: var(--danger); color: white; }
+    .btn-outline { background: white; color: var(--primary); border: 1.5px solid var(--primary); }
+
+    .hint { font-size: 0.78rem; color: var(--muted); margin-top: 8px; line-height: 1.6; }
+
+    .result-success {
+      background: #f0fff4; border: 1px solid #9ae6b4;
+      color: #276749; font-weight: 600;
+      padding: 13px 18px; border-radius: 10px; font-size: 0.9rem;
+    }
+    .result-error {
+      background: #fff5f5; border: 1px solid #feb2b2;
+      color: #c53030; font-weight: 600;
+      padding: 13px 18px; border-radius: 10px; font-size: 0.9rem;
+    }
+    .result-item {
+      background: #f8f9ff; border: 1px solid #e0dcf8;
+      border-radius: 10px; padding: 14px 18px;
+      margin-bottom: 10px; font-size: 0.88rem; line-height: 1.8;
+    }
+    .result-item:last-child { margin-bottom: 0; }
+    .field { display: flex; gap: 10px; align-items: baseline; }
+    .label { color: var(--muted); font-size: 0.78rem; min-width: 100px; }
+    .value { color: var(--text); font-weight: 500; }
+
+    .poll-card {
+      background: #f8f9ff; border: 1px solid #e0dcf8;
+      border-radius: 12px; padding: 18px 22px; margin-bottom: 12px;
+    }
+    .poll-name { font-weight: 700; font-size: 0.95rem; color: var(--primary); margin-bottom: 14px; }
+    .poll-question { font-weight: 600; font-size: 0.85rem; color: var(--text); margin-bottom: 10px; }
+    .bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 7px; }
+    .bar-label { font-size: 0.82rem; color: var(--text); min-width: 90px; text-align: right; }
+    .bar-track { flex: 1; background: #e0dcf8; border-radius: 20px; height: 18px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, #5b4fcf, #7c6fe0); border-radius: 20px; transition: width 0.6s ease; }
+    .bar-count { font-size: 0.78rem; color: var(--muted); min-width: 30px; }
+
+    .section { display: none; }
+    .section.active { display: block; }
+
+    #loginSection { max-width: 400px; margin: 90px auto; }
+    #loginSection .card { padding: 44px 40px; text-align: center; }
+    #loginSection .logo { font-size: 2.5rem; margin-bottom: 10px; }
+    #loginSection h2 { font-size: 1.5rem; font-weight: 700; color: var(--primary); margin-bottom: 6px; }
+    #loginSection .sub { color: var(--muted); font-size: 0.85rem; margin-bottom: 28px; }
+    #loginSection input { display: block; width: 100%; margin-bottom: 12px; min-width: unset; }
+    #loginSection .btn { width: 100%; padding: 13px; font-size: 0.95rem; margin-top: 6px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🎉 GatherUp</h1>
+  <span id="userBadge">לא מחובר</span>
+</header>
+
+<nav id="mainNav" style="display:none">
+  <button onclick="showTab('events')" id="tab-events">🗓 אירועים</button>
+  <button onclick="showTab('participants')" id="tab-participants">👥 משתתפים</button>
+  <button onclick="showTab('polls')" id="tab-polls">📊 סקרים</button>
+  <button onclick="showTab('financial')" id="tab-financial">💰 כספים</button>
+  <button class="logout" onclick="logout()">התנתקות</button>
+</nav>
+
+<main>
+
+  <div id="loginSection" class="section active">
+    <div class="card">
+      <div class="logo">🎉</div>
+      <h2>GatherUp</h2>
+      <p class="sub">ניהול אירועים בקלות</p>
+      <input id="loginEmail" type="email" placeholder="אימייל" value="miriam@gatherup.com" />
+      <input id="loginPass" type="password" placeholder="סיסמה" value="pass1234" />
+      <button class="btn btn-primary" onclick="login()">כניסה</button>
+      <p class="hint" style="margin-top:18px">
+        מנהל 1: miriam@gatherup.com / pass1234<br>
+        מנהל 2: shoshana@gatherup.com / pass5678<br>
+        משתתפת: sara@example.com / sara1234<br>
+        משתתפת: leah@example.com / leah1234
+      </p>
+    </div>
+  </div>
+
+  <div id="eventsSection" class="section">
+    <div class="card">
+      <div class="card-title">📋 אירועים</div>
+      <div class="row">
+        <button class="btn btn-outline" onclick="apiGet('/api/events','rp1')">כל האירועים</button>
+        <button class="btn btn-outline" onclick="apiGet('/api/events/my','rp1')">האירועים שלי</button>
+        <button class="btn btn-outline" onclick="apiGet('/api/events/participating','rp1')">אירועים שאני משתתף</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title">➕ יצירת אירוע חדש</div>
+      <div class="row">
+        <input id="evName" placeholder="שם האירוע" />
+        <input id="evDate" type="datetime-local" />
+      </div>
+      <div class="row">
+        <input id="evLocation" placeholder="מיקום" />
+        <button class="btn btn-success" onclick="createNewEvent()">צור אירוע</button>
+      </div>
+    </div>
+    <div id="afterCreateCard" style="display:none" class="card">
+      <button class="btn btn-outline" onclick="apiGet('/api/events','rp1')">הצג את כל האירועים</button>
+    </div>
+    <div id="rp1"></div>
+  </div>
+
+  <div id="participantsSection" class="section">
+    <div class="card">
+      <div class="card-title">👥 משתתפי אירוע</div>
+      <div class="row">
+        <input id="partEventId" placeholder="מזהה אירוע" value="1" style="max-width:130px" />
+        <button class="btn btn-outline" onclick="loadParticipants(document.getElementById('partEventId').value)">הצג משתתפים</button>
+      </div>
+      <hr class="divider" />
+      <div class="card-title">➕ הוספת משתתף</div>
+      <div class="row">
+        <input id="pEventId" placeholder="מזהה אירוע" value="1" style="max-width:100px" />
+        <input id="pId" placeholder="מזהה" style="max-width:80px" />
+        <input id="pName" placeholder="שם" />
+        <input id="pEmail" type="email" placeholder="אימייל" />
+      </div>
+      <button class="btn btn-success" onclick="addParticipant()">הוסף משתתף</button>
+      <hr class="divider" />
+      <div class="card-title">✅ אישור הגעה</div>
+      <p class="hint">💡 לחצי "הצג משתתפים" למעלה — כפתורי אישור/דחייה יופיעו ליד כל משתתף</p>
+    </div>
+    <div id="rp2"></div>
+  </div>
+
+  <div id="pollsSection" class="section">
+    <div class="card">
+      <div id="viewPollsSection">
+        <div class="card-title">📊 צפייה בסקרים</div>
+        <div class="row">
+          <div style="display:flex;flex-direction:column;gap:4px;flex:1;min-width:120px">
+            <label style="font-size:0.75rem;color:var(--muted);font-weight:600">מזהה אירוע</label>
+            <input id="pollEventId" placeholder="לדוגמה: 1" value="1" />
+          </div>
+          <button class="btn btn-outline" style="align-self:flex-end" onclick="getPolls()">הצג סקרי אירוע</button>
+          <div id="pollResultsBtn" style="display:flex;gap:10px;align-items:flex-end">
+            <div style="display:flex;flex-direction:column;gap:4px;flex:1;min-width:120px">
+              <label style="font-size:0.75rem;color:var(--muted);font-weight:600">מזהה סקר</label>
+              <input id="pollResId" placeholder="לדוגמה: 1" value="1" />
+            </div>
+            <button class="btn btn-primary" style="align-self:flex-end" onclick="getPollResults()">הצג תוצאות</button>
+          </div>
+        </div>
+        <hr class="divider" />
+      </div>
+      <div id="createPollSection">
+        <div class="card-title">➕ יצירת סקר חדש</div>
+        <div class="row">
+          <input id="newPollEventId" placeholder="מזהה אירוע" value="1" style="max-width:110px" />
+          <input id="newPollName" placeholder="שם הסקר" />
+          <input id="newPollDate" type="date" />
+        </div>
+        <button class="btn btn-success" onclick="createPoll()" style="margin-top:4px">צור סקר</button>
+        <hr class="divider" />
+      </div>
+      <div class="card-title">🗳 הצבעה</div>
+      <div class="row">
+        <div style="display:flex;flex-direction:column;gap:4px;flex:1;min-width:100px">
+          <label style="font-size:0.75rem;color:var(--muted);font-weight:600">מזהה סקר</label>
+          <input id="votePollId" placeholder="לדוגמה: 1" value="1" />
+        </div>
+        <button class="btn btn-outline" style="align-self:flex-end" onclick="loadPollForVoting()">טען סקר</button>
+      </div>
+      <div id="voteOptionsContainer" style="margin-top:12px"></div>
+    </div>
+    <div id="rp3"></div>
+  </div>
+
+  <div id="financialSection" class="section">
+    <div class="card">
+      <div class="card-title">💰 סיכום כספי</div>
+      <div class="row">
+        <input id="finEventId" placeholder="מזהה אירוע" value="1" style="max-width:130px" />
+        <button class="btn btn-outline" onclick="apiGet('/api/financial/event/'+v('finEventId')+'/summary','rp4')">סיכום תקציב</button>
+        <button class="btn btn-outline" onclick="apiGet('/api/financial/event/'+v('finEventId')+'/vendors','rp4')">ספקים</button>
+      </div>
+      <hr class="divider" />
+      <div class="card-title">💳 רישום תשלום</div>
+      <div class="row">
+        <input id="payParticipantId" placeholder="מזהה משתתף" style="max-width:160px" />
+        <input id="payAmount" type="number" placeholder="סכום" style="max-width:110px" />
+        <button class="btn btn-success" onclick="registerPayment()">רשום תשלום</button>
+      </div>
+      <hr class="divider" />
+      <div class="card-title">📌 הוספת חוב לספק</div>
+      <div class="row">
+        <input id="debtVendorId" placeholder="מזהה ספק" style="max-width:130px" />
+        <input id="debtAmount" type="number" placeholder="סכום" style="max-width:110px" />
+        <button class="btn btn-danger" onclick="addDebt()">הוסף חוב</button>
+      </div>
+    </div>
+    <div id="rp4"></div>
+  </div>
+
+</main>
+
+<script>
+  let token = localStorage.getItem('token') || '';
+  let userName = localStorage.getItem('userName') || '';
+  let userRole = localStorage.getItem('userRole') || '';
+
+  if (token && userName) {
+    document.getElementById('userBadge').textContent = '👤 ' + userName;
+    document.getElementById('mainNav').style.display = 'flex';
+    applyRoleUI();
+    showSection('eventsSection');
+    showTab('events');
+  }
+
+  function applyRoleUI() {
+    if (userRole === 'Participant') {
+      document.getElementById('tab-participants').style.display = 'none';
+      document.getElementById('tab-financial').style.display = 'none';
+      document.getElementById('createPollSection').style.display = 'none';
+      document.getElementById('viewPollsSection').style.display = 'none';
+    } else {
+      document.getElementById('tab-participants').style.display = '';
+      document.getElementById('tab-financial').style.display = '';
+      document.getElementById('createPollSection').style.display = '';
+      document.getElementById('viewPollsSection').style.display = '';
+    }
+  }
+
+  function v(id) { return document.getElementById(id).value; }
+
+  function showTab(name) {
+    ['events','participants','polls','financial'].forEach(t => {
+      document.getElementById(t+'Section').classList.remove('active');
+      document.getElementById('tab-'+t)?.classList.remove('active');
+    });
+    document.getElementById(name+'Section').classList.add('active');
+    document.getElementById('tab-'+name)?.classList.add('active');
+  }
+
+  function showSection(id) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    if (id === 'eventsSection') document.getElementById('tab-events')?.classList.add('active');
+  }
+
+  function logout() {
+    token = ''; userName = ''; userRole = '';
+    localStorage.removeItem('token');
+    localStorage.removeItem('userName');
+    localStorage.removeItem('userRole');
+    document.getElementById('userBadge').textContent = 'לא מחובר';
+    document.getElementById('mainNav').style.display = 'none';
+    showSection('loginSection');
+  }
+
+  function headers() {
+    return { 'Content-Type': 'application/json', ...(token ? { Authorization: 'Bearer ' + token } : {}) };
+  }
+
+  const fieldNames = {
+    id: 'מזהה', name: 'שם', email: 'אימייל', date: 'תאריך', location: 'מיקום',
+    isAttending: 'מגיע', hasPaid: 'שילם', amountContributed: 'תרומה',
+    amountOwed: 'חוב', closingDate: 'תאריך סגירה',
+    totalExpected: 'סה"כ צפוי', totalCollected: 'סה"כ נגבה', totalOwed: 'סה"כ חוב',
+    eventManagerId: 'מנהל', eventHostId: 'מארח'
+  };
+
+  function renderItem(data) {
+    let html = '<div class="result-item">';
+    for (const [key, val] of Object.entries(data)) {
+      if (typeof val === 'object' || key === 'participantIds' || key === 'vendorAllocationIds' || key === 'pollIds' || key === 'questions' || key === 'password' || key === 'preferences' || key === 'notificationSubscriptions' || key === 'receipts') continue;
+      const label = fieldNames[key] || key;
+      let display = val;
+      if (key === 'isAttending') display = val === true ? '✓ כן' : val === false ? '✗ לא' : '⏳ ממתין';
+      else if (key === 'hasPaid') display = val ? '✓ שילם' : '✗ לא שילם';
+      else if (key === 'date' || key === 'closingDate') display = val ? new Date(val).toLocaleString('he-IL') : '-';
+      else if (['amountContributed','amountOwed','totalExpected','totalCollected','totalOwed'].includes(key)) display = '₪' + val;
+      html += `<div class="field"><span class="label">${label}</span><span class="value">${display}</span></div>`;
+    }
+    html += '</div>';
+    return html;
+  }
+
+  function renderParticipantsList(data) {
+    const items = Array.isArray(data) ? data : [data];
+    if (!items.length) return '<div class="result-success">אין משתתפים</div>';
+    return items.map(p => {
+      const status = p.isAttending === true ? '✓ מגיע' : p.isAttending === false ? '✗ לא מגיע' : '⏳ ממתין';
+      const paid = p.hasPaid ? '✓ שילם' : '✗ לא שילם';
+      let html = `<div class="result-item">`;
+      html += `<div class="field"><span class="label">מזהה</span><span class="value">${p.id}</span></div>`;
+      html += `<div class="field"><span class="label">שם</span><span class="value">${p.name}</span></div>`;
+      html += `<div class="field"><span class="label">אימייל</span><span class="value">${p.email}</span></div>`;
+      html += `<div class="field"><span class="label">סטטוס</span><span class="value">${status}</span></div>`;
+      html += `<div class="field"><span class="label">תשלום</span><span class="value">${paid} (₪${p.amountContributed || 0})</span></div>`;
+      html += `<div style="display:flex;gap:6px;margin-top:8px">`;
+      html += `<button class="btn btn-success" style="padding:5px 14px;font-size:0.8rem" onclick="confirmAttendanceById(${p.id},true)">אשר הגעה ✓</button>`;
+      html += `<button class="btn btn-danger" style="padding:5px 14px;font-size:0.8rem" onclick="confirmAttendanceById(${p.id},false)">דחה ✗</button>`;
+      html += `</div></div>`;
+      return html;
+    }).join('');
+  }
+
+  function renderPollResults(data) {
+    // data can be { poll, questionsResults } or array of polls
+    if (data.poll && data.questionsResults) {
+      let html = `<div class="poll-card"><div class="poll-name">📊 ${data.poll.name}</div>`;
+      data.questionsResults.forEach(qr => {
+        html += `<div class="poll-question">${qr.question.questionText}</div>`;
+        if (qr.breakdown) {
+          qr.breakdown.forEach(b => {
+            const pct = Math.round(b.percentage);
+            html += `<div class="bar-row">
+              <span class="bar-label">${b.option}</span>
+              <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+              <span class="bar-count">${b.count} (${pct}%)</span>
+            </div>`;
+          });
+        }
+        // Vote buttons
+        if (qr.question.options && data.poll.id) {
+          html += `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">`;
+          qr.question.options.forEach(opt => {
+            html += `<button class="btn btn-outline" style="padding:6px 14px;font-size:0.8rem" onclick="submitVote(${data.poll.id},${qr.question.id},'${opt}')">הצבע: ${opt}</button>`;
+          });
+          html += `</div>`;
+        }
+      });
+      html += '</div>';
+      return html;
+    }
+    // fallback for array of polls (from "show event polls")
+    const polls = Array.isArray(data) ? data : [data];
+    return polls.map(poll => {
+      let html = `<div class="poll-card"><div class="poll-name">📊 ${poll.name || 'סקר'} (מזהה: ${poll.id})</div>`;
+      if (poll.questions) {
+        poll.questions.forEach(q => {
+          html += `<div class="poll-question">${q.questionText}</div>`;
+          if (q.options) {
+            q.options.forEach(opt => {
+              html += `<div class="bar-row"><span class="bar-label">${opt}</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span class="bar-count">-</span></div>`;
+            });
+            html += `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">`;
+            q.options.forEach(opt => {
+              html += `<button class="btn btn-outline" style="padding:6px 14px;font-size:0.8rem" onclick="submitVote(${poll.id},${q.id},'${opt}')">הצבע: ${opt}</button>`;
+            });
+            html += `</div>`;
+          }
+        });
+      }
+      html += '</div>';
+      return html;
+    }).join('');
+  }
+
+  async function submitVote(pollId, questionId, option) {
+    try {
+      const r = await fetch('/api/polls/' + pollId + '/vote', {
+        method: 'POST', headers: headers(),
+        body: JSON.stringify({ questionId: questionId, selectedOption: option })
+      });
+      if (r.status === 204) {
+        display({ message: `הצבעת על "${option}" נרשמה ✓` }, 'rp3');
+        setTimeout(() => apiGet('/api/polls/' + pollId + '/results', 'rp3'), 800);
+      } else {
+        const err = await r.json().catch(() => ({}));
+        display({ error: 'שגיאה: ' + (err.message || err.error || r.status) }, 'rp3');
+      }
+    } catch(e) { display({ error: e.message }, 'rp3'); }
+  }
+
+  function display(data, panelId = 'rp1') {
+    const el = document.getElementById(panelId);
+    if (!el) return;
+    if (data?.error) { el.innerHTML = `<div class="result-error">❌ ${data.error}</div>`; return; }
+    if (data?.message) { el.innerHTML = `<div class="result-success">✅ ${data.message}</div>`; return; }
+    // Poll results format
+    if (data?.poll && data?.questionsResults) { el.innerHTML = renderPollResults(data); return; }
+    const items = Array.isArray(data) ? data : [data];
+    if (!items.length) { el.innerHTML = '<div class="result-success">אין תוצאות</div>'; return; }
+    if (items[0]?.questions !== undefined) {
+      el.innerHTML = renderPollResults(items);
+    } else {
+      el.innerHTML = items.map(renderItem).join('');
+    }
+  }
+
+  async function apiGet(url, panelId = 'rp1') {
+    try {
+      const r = await fetch(url, { headers: headers() });
+      display(await r.json(), panelId);
+    } catch(e) { display({ error: e.message }, panelId); }
+  }
+
+  async function login() {
+    try {
+      const r = await fetch('/api/auth/login', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: v('loginEmail'), password: v('loginPass') })
+      });
+      const data = await r.json();
+      if (r.ok) {
+        token = data.token; userName = data.name; userRole = data.role;
+        localStorage.setItem('token', token);
+        localStorage.setItem('userName', userName);
+        localStorage.setItem('userRole', userRole);
+        document.getElementById('userBadge').textContent = '👤 ' + userName;
+        document.getElementById('mainNav').style.display = 'flex';
+        applyRoleUI();
+        showSection('eventsSection');
+        showTab('events');
+      } else {
+        alert('שגיאה: ' + (data.error || 'פרטים שגויים'));
+      }
+    } catch(e) { alert('שגיאת רשת: ' + e.message); }
+  }
+
+  async function createNewEvent() {
+    try {
+      const r = await fetch('/api/events', {
+        method: 'POST', headers: headers(),
+        body: JSON.stringify({ name: v('evName'), date: v('evDate'), location: v('evLocation') })
+      });
+      if (r.ok) {
+        display({ message: 'האירוע נוצר בהצלחה ✓' });
+        document.getElementById('evName').value = '';
+        document.getElementById('evDate').value = '';
+        document.getElementById('evLocation').value = '';
+        document.getElementById('afterCreateCard').style.display = 'block';
+      } else {
+        display({ error: 'שגיאה ביצירת האירוע' });
+      }
+    } catch(e) { display({ error: e.message }); }
+  }
+
+  async function addParticipant() {
+    try {
+      const r = await fetch('/api/participants/event/' + v('pEventId'), {
+        method: 'POST', headers: headers(),
+        body: JSON.stringify({ id: parseInt(v('pId')) || 0, name: v('pName'), email: v('pEmail'), password: v('pEmail').split('@')[0] + '1234' })
+      });
+      if (r.ok) {
+        display({ message: 'משתתף נוסף בהצלחה ✓' }, 'rp2');
+      } else {
+        const err = await r.json().catch(() => ({}));
+        display({ error: err.error || 'שגיאה בהוספת משתתף' }, 'rp2');
+      }
+    } catch(e) { display({ error: e.message }, 'rp2'); }
+  }
+
+  async function confirmAttendance(isAttending) {
+    // legacy - not used anymore
+  }
+
+  async function confirmAttendanceById(id, isAttending) {
+    try {
+      const r = await fetch('/api/participants/' + id + '/attendance', {
+        method: 'PUT', headers: headers(),
+        body: JSON.stringify({ isAttending })
+      });
+      if (r.status === 204) {
+        display({ message: isAttending ? 'הגעה אושרה ✓' : 'הגעה נדחתה ✗' }, 'rp2');
+        // refresh participant list
+        const eventId = v('partEventId');
+        if (eventId) setTimeout(() => loadParticipants(eventId), 500);
+      } else {
+        const err = await r.json().catch(() => ({}));
+        display({ error: err.error || 'שגיאה' }, 'rp2');
+      }
+    } catch(e) { display({ error: e.message }, 'rp2'); }
+  }
+
+  async function loadParticipants(eventId) {
+    try {
+      const r = await fetch('/api/participants/event/' + eventId, { headers: headers() });
+      const data = await r.json();
+      document.getElementById('rp2').innerHTML = renderParticipantsList(data);
+    } catch(e) { display({ error: e.message }, 'rp2'); }
+  }
+
+  async function getPolls() { await apiGet('/api/polls/event/' + v('pollEventId'), 'rp3'); }
+
+  async function getPollResults() { await apiGet('/api/polls/' + v('pollResId') + '/results', 'rp3'); }
+
+  async function loadPollForVoting() {
+    const pollId = v('votePollId');
+    if (!pollId) return;
+    try {
+      const r = await fetch('/api/polls/' + pollId, { headers: headers() });
+      if (!r.ok) { document.getElementById('voteOptionsContainer').innerHTML = '<div class="result-error">סקר לא נמצא</div>'; return; }
+      const poll = await r.json();
+      let html = '';
+      poll.questions.forEach((q, idx) => {
+        html += `<div style="margin-bottom:16px;padding:14px;background:#f8f9ff;border-radius:10px;border:1px solid #e0dcf8">`;
+        html += `<label style="font-weight:600;font-size:0.88rem;display:block;margin-bottom:8px">${q.questionText}</label>`;
+        html += `<div class="row">`;
+        html += `<select id="voteSelect_${q.id}" style="flex:2">`;
+        html += `<option value="">-- בחרי תשובה --</option>`;
+        q.options.forEach(opt => {
+          html += `<option value="${opt}">${opt}</option>`;
+        });
+        html += `</select>`;
+        html += `<button class="btn btn-primary" onclick="submitVote(${poll.id},${q.id},document.getElementById('voteSelect_${q.id}').value)">שלח הצבעה</button>`;
+        html += `</div></div>`;
+      });
+      document.getElementById('voteOptionsContainer').innerHTML = html;
+    } catch(e) { document.getElementById('voteOptionsContainer').innerHTML = '<div class="result-error">' + e.message + '</div>'; }
+  }
+
+  async function loadPollOptions() { loadPollForVoting(); }
+  async function vote() { loadPollForVoting(); }
+
+  async function createPoll() {
+    try {
+      const r = await fetch('/api/polls/event/' + v('newPollEventId'), {
+        method: 'POST', headers: headers(),
+        body: JSON.stringify({
+          name: v('newPollName'), closingDate: v('newPollDate'),
+          questions: [{ questionText: 'מה התאריך המועדף?', options: ['Sunday', 'Monday', 'Tuesday'] }]
+        })
+      });
+      display({ message: r.ok ? 'סקר נוצר בהצלחה ✓' : 'שגיאה ביצירת סקר' }, 'rp3');
+    } catch(e) { display({ error: e.message }, 'rp3'); }
+  }
+
+  async function vote() {
+    try {
+      const r = await fetch('/api/polls/' + v('votePollId') + '/vote', {
+        method: 'POST', headers: headers(),
+        body: JSON.stringify({ questionId: parseInt(v('voteQId')), selectedOption: v('voteOption') })
+      });
+      display({ message: r.status === 204 ? 'הצבעה נרשמה בהצלחה ✓' : 'שגיאה בהצבעה' }, 'rp3');
+    } catch(e) { display({ error: e.message }, 'rp3'); }
+  }
+
+  async function registerPayment() {
+    try {
+      const r = await fetch('/api/financial/participants/' + v('payParticipantId') + '/payment', {
+        method: 'POST', headers: headers(),
+        body: JSON.stringify({ amount: parseFloat(v('payAmount')) })
+      });
+      display({ message: r.status === 204 ? 'תשלום נרשם בהצלחה ✓' : 'שגיאה' }, 'rp4');
+    } catch(e) { display({ error: e.message }, 'rp4'); }
+  }
+
+  async function addDebt() {
+    try {
+      const r = await fetch('/api/financial/vendors/' + v('debtVendorId') + '/debt', {
+        method: 'POST', headers: headers(),
+        body: JSON.stringify({ amount: parseFloat(v('debtAmount')) })
+      });
+      display({ message: r.status === 204 ? 'חוב נוסף בהצלחה ✓' : 'שגיאה' }, 'rp4');
+    } catch(e) { display({ error: e.message }, 'rp4'); }
+  }
+</script>
+</body>
+</html>

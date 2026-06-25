@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/GatherUp.API/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-1kIPjCpRl\u002Bg/Mdd\u002BUG8471AcmsvPHiuSJsgm9YyDLlg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"24371"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u00221kIPjCpRl\u002Bg/Mdd\u002BUG8471AcmsvPHiuSJsgm9YyDLlg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 23 Jun 2026 08:10:02 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/GatherUp.API/index.qn8ot9om0l.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"qn8ot9om0l"},{"Name":"integrity","Value":"sha256-1kIPjCpRl\u002Bg/Mdd\u002BUG8471AcmsvPHiuSJsgm9YyDLlg="},{"Name":"label","Value":"_content/GatherUp.API/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"24371"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u00221kIPjCpRl\u002Bg/Mdd\u002BUG8471AcmsvPHiuSJsgm9YyDLlg=\u0022"},{"Name":"Last-Modified","Value":"Tue, 23 Jun 2026 08:10:02 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

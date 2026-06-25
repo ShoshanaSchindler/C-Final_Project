@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "FIi5m5P/LSvBdZFgy8qpEMasbmtY1PCatWbIaqfAE54=",
+  "Source": "GatherUp.API",
+  "BasePath": "_content/GatherUp.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "GatherUp.API\\wwwroot",
+      "Source": "GatherUp.API",
+      "ContentRoot": "c:\\Users\\User\\Downloads\\C-Final_Project-main (2)\\C-Final_Project-main\\C-Final_Project-main\\GatherUp.API\\wwwroot\\",
+      "BasePath": "_content/GatherUp.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "c:\\Users\\User\\Downloads\\C-Final_Project-main (2)\\C-Final_Project-main\\C-Final_Project-main\\GatherUp.API\\wwwroot\\index.html",
+      "SourceId": "GatherUp.API",
+      "SourceType": "Discovered",
+      "ContentRoot": "c:\\Users\\User\\Downloads\\C-Final_Project-main (2)\\C-Final_Project-main\\C-Final_Project-main\\GatherUp.API\\wwwroot\\",
+      "BasePath": "_content/GatherUp.API",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ]
+}

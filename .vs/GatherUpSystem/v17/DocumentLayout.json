@@ -1,0 +1,317 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\do\\pollquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\do\\pollquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE71AB9-0833-473B-A315-6D42E6B955AA}|GatherUp.Tests\\GatherUp.Tests.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherup.tests\\gatherup.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8BE71AB9-0833-473B-A315-6D42E6B955AA}|GatherUp.Tests\\GatherUp.Tests.csproj|solutionrelative:gatherup.tests\\gatherup.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BE71AB9-0833-473B-A315-6D42E6B955AA}|GatherUp.Tests\\GatherUp.Tests.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherup.tests\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BE71AB9-0833-473B-A315-6D42E6B955AA}|GatherUp.Tests\\GatherUp.Tests.csproj|solutionrelative:gatherup.tests\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\do\\mailingpreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\do\\mailingpreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\do\\poll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\do\\poll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\gatherup.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\gatherup.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\interfaces\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\interfaces\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\do\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\do\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9289055D-9BAF-4C86-991A-5DEAD69D915E}|GatherUp.infrastructure\\GatherUp.Infrastructure.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherup.infrastructure\\data\\initialize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9289055D-9BAF-4C86-991A-5DEAD69D915E}|GatherUp.infrastructure\\GatherUp.Infrastructure.csproj|solutionrelative:gatherup.infrastructure\\data\\initialize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\do\\eventhost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\do\\eventhost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\do\\eventmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\do\\eventmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\do\\participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\do\\participant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\do\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\do\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\do\\receiptdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\do\\receiptdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherupsystem.core\\do\\vendorallocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233152BC-CF62-4136-A407-EAC1B7DD4B6B}|GatherUpSystem.core\\GatherUp.core.csproj|solutionrelative:gatherupsystem.core\\do\\vendorallocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9289055D-9BAF-4C86-991A-5DEAD69D915E}|GatherUp.infrastructure\\GatherUp.Infrastructure.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherup.infrastructure\\memory\\memoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9289055D-9BAF-4C86-991A-5DEAD69D915E}|GatherUp.infrastructure\\GatherUp.Infrastructure.csproj|solutionrelative:gatherup.infrastructure\\memory\\memoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9289055D-9BAF-4C86-991A-5DEAD69D915E}|GatherUp.infrastructure\\GatherUp.Infrastructure.csproj|c:\\users\\shoshana\\downloads\\gatherupsystem.core-main\\gatherupsystem.core-main\\gatherup.infrastructure\\gatherup.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9289055D-9BAF-4C86-991A-5DEAD69D915E}|GatherUp.infrastructure\\GatherUp.Infrastructure.csproj|solutionrelative:gatherup.infrastructure\\gatherup.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Initialize.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUp.infrastructure\\Data\\Initialize.cs",
+              "RelativeDocumentMoniker": "GatherUp.infrastructure\\Data\\Initialize.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUp.infrastructure\\Data\\Initialize.cs",
+              "RelativeToolTip": "GatherUp.infrastructure\\Data\\Initialize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:40:22.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MemoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUp.infrastructure\\Memory\\MemoryRepository.cs",
+              "RelativeDocumentMoniker": "GatherUp.infrastructure\\Memory\\MemoryRepository.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUp.infrastructure\\Memory\\MemoryRepository.cs",
+              "RelativeToolTip": "GatherUp.infrastructure\\Memory\\MemoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:38:03.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\Event.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\DO\\Event.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\Event.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\DO\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:35:26.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Poll.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\Poll.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\DO\\Poll.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\Poll.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\DO\\Poll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:35:08.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PollQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\PollQuestion.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\DO\\PollQuestion.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\PollQuestion.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\DO\\PollQuestion.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:34:30.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "VendorAllocation.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\VendorAllocation.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\DO\\VendorAllocation.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\VendorAllocation.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\DO\\VendorAllocation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:34:01.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReceiptDetails.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\ReceiptDetails.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\DO\\ReceiptDetails.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\ReceiptDetails.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\DO\\ReceiptDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:33:13.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Participant.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\Participant.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\DO\\Participant.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\Participant.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\DO\\Participant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:28:57.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EventHost.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\EventHost.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\DO\\EventHost.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\EventHost.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\DO\\EventHost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:28:16.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EventManager.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\EventManager.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\DO\\EventManager.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\EventManager.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\DO\\EventManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:27:54.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\Person.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\DO\\Person.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\Person.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\DO\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:26:44.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MailingPreference.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\MailingPreference.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\DO\\MailingPreference.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\DO\\MailingPreference.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\DO\\MailingPreference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:26:19.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T13:23:54.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\Interfaces\\IEntity.cs",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\Interfaces\\IEntity.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\Interfaces\\IEntity.cs",
+              "RelativeToolTip": "GatherUpSystem.core\\Interfaces\\IEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T12:27:45.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GatherUp.core.csproj",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\GatherUp.core.csproj",
+              "RelativeDocumentMoniker": "GatherUpSystem.core\\GatherUp.core.csproj",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUpSystem.core\\GatherUp.core.csproj",
+              "RelativeToolTip": "GatherUpSystem.core\\GatherUp.core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-02T12:23:46.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GatherUp.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUp.Tests\\GatherUp.Tests.csproj",
+              "RelativeDocumentMoniker": "GatherUp.Tests\\GatherUp.Tests.csproj",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUp.Tests\\GatherUp.Tests.csproj",
+              "RelativeToolTip": "GatherUp.Tests\\GatherUp.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-02T12:21:04.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GatherUp.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUp.infrastructure\\GatherUp.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "GatherUp.infrastructure\\GatherUp.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUp.infrastructure\\GatherUp.Infrastructure.csproj",
+              "RelativeToolTip": "GatherUp.infrastructure\\GatherUp.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-02T12:20:34.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUp.Tests\\Program.cs",
+              "RelativeDocumentMoniker": "GatherUp.Tests\\Program.cs",
+              "ToolTip": "C:\\Users\\Shoshana\\Downloads\\GatherUpSystem.core-main\\GatherUpSystem.core-main\\GatherUp.Tests\\Program.cs",
+              "RelativeToolTip": "GatherUp.Tests\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T12:20:18.679Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityListOfParticipant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Items>
+    <Participant Id="1">
+      <Name>Sara Cohen</Name>
+      <Email>malkamaryles@gmail.com</Email>
+      <Password />
+      <IsAttending>true</IsAttending>
+      <HasPaid>false</HasPaid>
+      <AmountContributed>0</AmountContributed>
+      <Preferences>
+        <MailingPreference>Email</MailingPreference>
+      </Preferences>
+      <NotificationSubscriptions>
+        <ParticipantNotificationType>PollCreated</ParticipantNotificationType>
+        <ParticipantNotificationType>EventDetailsChanged</ParticipantNotificationType>
+      </NotificationSubscriptions>
+    </Participant>
+    <Participant Id="2">
+      <Name>Leah Levi</Name>
+      <Email>shoshana.2085@gmail.com</Email>
+      <Password />
+      <IsAttending>true</IsAttending>
+      <HasPaid>true</HasPaid>
+      <AmountContributed>270</AmountContributed>
+      <Preferences>
+        <MailingPreference>Email</MailingPreference>
+        <MailingPreference>WhatsApp</MailingPreference>
+      </Preferences>
+      <NotificationSubscriptions />
+    </Participant>
+    <Participant Id="3">
+      <Name>Chani Klein</Name>
+      <Email>chani.klein@example.com</Email>
+      <Password />
+      <IsAttending xsi:nil="true" />
+      <HasPaid>false</HasPaid>
+      <AmountContributed>0</AmountContributed>
+      <Preferences>
+        <MailingPreference>Email</MailingPreference>
+      </Preferences>
+      <NotificationSubscriptions>
+        <ParticipantNotificationType>PollCreated</ParticipantNotificationType>
+      </NotificationSubscriptions>
+    </Participant>
+  </Items>
+</EntityListOfParticipant>

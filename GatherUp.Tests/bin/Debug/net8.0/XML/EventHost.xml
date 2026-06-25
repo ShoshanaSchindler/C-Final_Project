@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityListOfEventHost xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Items>
+    <EventHost Id="1">
+      <Name>Rachel Host</Name>
+      <Email>shoshana.2085@gmail.com</Email>
+    </EventHost>
+  </Items>
+</EntityListOfEventHost>

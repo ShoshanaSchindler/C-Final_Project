@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EntityListOfEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Items>
+    <Event Id="1">
+      <Name>GatherUp Opening Gala</Name>
+      <Date>2025-08-15T18:00:00</Date>
+      <Location>Jerusalem Grand Hall</Location>
+      <EventManagerId>1</EventManagerId>
+      <EventHostId>1</EventHostId>
+      <ParticipantIds>
+        <int>1</int>
+        <int>2</int>
+        <int>10</int>
+        <int>11</int>
+        <int>3</int>
+      </ParticipantIds>
+      <VendorAllocationIds>
+        <int>1</int>
+      </VendorAllocationIds>
+      <PollIds>
+        <int>1</int>
+      </PollIds>
+    </Event>
+    <Event Id="2">
+      <Name>Summer Reunion</Name>
+      <Date>2025-09-20T17:00:00</Date>
+      <Location>Tel Aviv Beach</Location>
+      <EventManagerId>2</EventManagerId>
+      <EventHostId>1</EventHostId>
+      <ParticipantIds>
+        <int>3</int>
+      </ParticipantIds>
+      <VendorAllocationIds>
+        <int>2</int>
+      </VendorAllocationIds>
+      <PollIds>
+        <int>2</int>
+      </PollIds>
+    </Event>
+    <Event Id="3">
+      <Name>ללכת למכולת</Name>
+      <Date>2026-07-02T13:01:00</Date>
+      <Location>בית שמש</Location>
+      <EventManagerId>1</EventManagerId>
+      <EventHostId>0</EventHostId>
+      <ParticipantIds />
+      <VendorAllocationIds />
+      <PollIds />
+    </Event>
+  </Items>
+</EntityListOfEvent>

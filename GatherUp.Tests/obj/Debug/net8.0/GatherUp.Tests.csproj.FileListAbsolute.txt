@@ -1,0 +1,89 @@
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.exe
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.deps.json
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.runtimeconfig.json
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.dll
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.pdb
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\bin\Debug\net8.0\GatherUp.core.dll
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Infrastructure.dll
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Infrastructure.pdb
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\bin\Debug\net8.0\GatherUp.core.pdb
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.csproj.AssemblyReference.cache
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.AssemblyInfoInputs.cache
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.AssemblyInfo.cs
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.csproj.CoreCompileInputs.cache
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\GatherUp.7BE07891.Up2Date
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.dll
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\refint\GatherUp.Tests.dll
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.pdb
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.genruntimeconfig.cache
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUp.Tests\obj\Debug\net8.0\ref\GatherUp.Tests.dll
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.dll
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\refint\GatherUp.Tests.dll
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.pdb
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.exe
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.deps.json
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.runtimeconfig.json
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.dll
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.pdb
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Infrastructure.dll
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Infrastructure.pdb
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.core.pdb
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.csproj.AssemblyReference.cache
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.AssemblyInfoInputs.cache
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.AssemblyInfo.cs
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.csproj.CoreCompileInputs.cache
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.7BE07891.Up2Date
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.genruntimeconfig.cache
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUp.Tests\obj\Debug\net8.0\ref\GatherUp.Tests.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.exe
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.deps.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.runtimeconfig.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.BL.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Infrastructure.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Infrastructure.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.core.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.BL.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.csproj.AssemblyReference.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.AssemblyInfoInputs.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.AssemblyInfo.cs
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.csproj.CoreCompileInputs.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.7BE07891.Up2Date
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\refint\GatherUp.Tests.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.genruntimeconfig.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\ref\GatherUp.Tests.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.exe
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.deps.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.runtimeconfig.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Tests.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\MailKit.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\MimeKit.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.BL.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.core.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Infrastructure.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.Infrastructure.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.core.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\bin\Debug\net8.0\GatherUp.BL.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.csproj.AssemblyReference.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.AssemblyInfoInputs.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.AssemblyInfo.cs
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.csproj.CoreCompileInputs.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.7BE07891.Up2Date
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\refint\GatherUp.Tests.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\GatherUp.Tests.genruntimeconfig.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.Tests\obj\Debug\net8.0\ref\GatherUp.Tests.dll

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "index.html",
+      "AssetFile": "index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24371"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1kIPjCpRl+g/Mdd+UG8471AcmsvPHiuSJsgm9YyDLlg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Jun 2026 08:10:02 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-1kIPjCpRl+g/Mdd+UG8471AcmsvPHiuSJsgm9YyDLlg="
+        }
+      ]
+    },
+    {
+      "Route": "index.qn8ot9om0l.html",
+      "AssetFile": "index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "24371"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"1kIPjCpRl+g/Mdd+UG8471AcmsvPHiuSJsgm9YyDLlg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 23 Jun 2026 08:10:02 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "qn8ot9om0l"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-1kIPjCpRl+g/Mdd+UG8471AcmsvPHiuSJsgm9YyDLlg="
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        }
+      ]
+    }
+  ]
+}

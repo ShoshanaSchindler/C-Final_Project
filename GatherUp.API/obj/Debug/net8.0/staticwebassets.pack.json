@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "c:\\Users\\User\\Downloads\\C-Final_Project-main (2)\\C-Final_Project-main\\C-Final_Project-main\\GatherUp.API\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GatherUp.API.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.GatherUp.API.props",
+      "PackagePath": "build\\GatherUp.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.GatherUp.API.props",
+      "PackagePath": "buildMultiTargeting\\GatherUp.API.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.GatherUp.API.props",
+      "PackagePath": "buildTransitive\\GatherUp.API.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

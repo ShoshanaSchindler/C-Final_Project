@@ -1,0 +1,44 @@
+C:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.AssemblyInfoInputs.cache
+C:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.AssemblyInfo.cs
+C:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.csproj.CoreCompileInputs.cache
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.deps.json
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.dll
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.pdb
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.dll
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\obj\Debug\net8.0\refint\GatherUp.core.dll
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.pdb
+c:\Users\Owner\source\repos\GatherUpSystem.core\GatherUpSystem.core\obj\Debug\net8.0\ref\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.deps.json
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.pdb
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.AssemblyInfoInputs.cache
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.AssemblyInfo.cs
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.csproj.CoreCompileInputs.cache
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\obj\Debug\net8.0\refint\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.pdb
+c:\Users\Shoshana\Downloads\GatherUpSystem.core-main\GatherUpSystem.core-main\GatherUpSystem.core\obj\Debug\net8.0\ref\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.deps.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.AssemblyInfoInputs.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.AssemblyInfo.cs
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.csproj.CoreCompileInputs.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\refint\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\ref\GatherUp.core.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.deps.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\bin\Debug\net8.0\GatherUp.core.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.AssemblyInfoInputs.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.AssemblyInfo.cs
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.csproj.CoreCompileInputs.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\refint\GatherUp.core.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\GatherUp.core.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUpSystem.core\obj\Debug\net8.0\ref\GatherUp.core.dll

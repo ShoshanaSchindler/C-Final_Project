@@ -1,0 +1,107 @@
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\appsettings.Development.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\appsettings.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.staticwebassets.runtime.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.staticwebassets.endpoints.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.exe
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.deps.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.runtimeconfig.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.BL.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.core.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.Infrastructure.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.core.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.Infrastructure.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.BL.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.csproj.AssemblyReference.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.AssemblyInfoInputs.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.AssemblyInfo.cs
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.csproj.CoreCompileInputs.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.MvcApplicationPartsAssemblyInfo.cs
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.MvcApplicationPartsAssemblyInfo.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\scopedcss\bundle\GatherUp.API.styles.css
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets.build.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets.development.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets\msbuild.GatherUp.API.Microsoft.AspNetCore.StaticWebAssets.props
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets\msbuild.GatherUp.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets\msbuild.build.GatherUp.API.props
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.GatherUp.API.props
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.GatherUp.API.props
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets.pack.json
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.52E94B0B.Up2Date
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\refint\GatherUp.API.dll
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.pdb
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.genruntimeconfig.cache
+c:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\ref\GatherUp.API.dll
+C:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+C:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\MailKit.dll
+C:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\MimeKit.dll
+C:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\Shoshana\Downloads\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\appsettings.Development.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\appsettings.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.staticwebassets.runtime.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.exe
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.deps.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.runtimeconfig.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.API.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\MailKit.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\MimeKit.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.BL.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.core.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.Infrastructure.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.core.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.Infrastructure.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\bin\Debug\net8.0\GatherUp.BL.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.csproj.AssemblyReference.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.AssemblyInfoInputs.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.AssemblyInfo.cs
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.csproj.CoreCompileInputs.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.MvcApplicationPartsAssemblyInfo.cs
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.MvcApplicationPartsAssemblyInfo.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets.build.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets.development.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets\msbuild.GatherUp.API.Microsoft.AspNetCore.StaticWebAssets.props
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets\msbuild.build.GatherUp.API.props
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.GatherUp.API.props
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.GatherUp.API.props
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\staticwebassets.pack.json
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\scopedcss\bundle\GatherUp.API.styles.css
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.52E94B0B.Up2Date
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\refint\GatherUp.API.dll
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.pdb
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\GatherUp.API.genruntimeconfig.cache
+c:\Users\User\Downloads\C-Final_Project-main (2)\C-Final_Project-main\C-Final_Project-main\GatherUp.API\obj\Debug\net8.0\ref\GatherUp.API.dll
